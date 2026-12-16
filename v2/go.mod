@@ -1,9 +1,9 @@
 module github.com/matsuri-tech/endpoints-go/v2
 
-go 1.25.0
+go 1.26
 
 require (
-	github.com/getkin/kin-openapi v0.153.0
+	github.com/getkin/kin-openapi v0.154.0
 	github.com/iancoleman/orderedmap v0.3.0
 	github.com/invopop/jsonschema v0.14.0
 	github.com/labstack/echo/v5 v5.4.7
