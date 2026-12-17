@@ -31,7 +31,7 @@ jobs:
         with:
           # golangci-lint はビルドされた Go バージョンと go.mod の Go バージョンの
           # 組み合わせでエラーになるため、latest ではなく明示的に固定する。
-          version: v2.15.0
+          version: v2.16.0
           working-directory: ${{ matrix.working-directory }}
           # --config の相対パスは working-directory 基準で解決されるため、絶対パスで渡す
           args: --config=${{ github.workspace }}/.golangci.yml --timeout 1m
